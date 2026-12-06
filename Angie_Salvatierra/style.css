@@ -1,0 +1,336 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F0F9FC;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    
+    background-color: #FFFFFF;
+    width: 100%;
+}
+
+header img{
+    width: 160px;
+    height: auto;
+}
+
+.parte_superior{
+    gap: 20px;
+    padding: 6px 24px;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    
+}
+
+.Buscar{
+    display: flex;
+    width: 50%;
+}
+
+.Buscar button{
+    font-size: 14px;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+    padding: 10px 20px;
+    border: none;
+    background-color: #00B9D9;
+    color: black;
+}
+
+.Buscar input{
+    border-radius: 10px 0 0 10px;
+    border: 1px solid #00B9D9;
+    padding: 12px;
+    width: 80%;
+    
+}
+
+
+.Mi_cuenta{
+     display: flex;
+     gap: 25px;
+}
+
+.Mi_cuenta img{
+    width: 20px;
+    height: 20px;
+
+}
+
+.Mi_cuenta button{
+    transition: 0,3s;
+    gap: 5px;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+}
+
+.Mi_cuenta button:hover{
+    transform: translateY(-3px);
+}
+
+.Mi_cuenta span{
+    
+    font-size: 14px;
+}
+
+nav{
+    background-color: #00B9D9;
+    padding: 12px;
+}
+
+nav ul{
+    gap: 50px;
+    list-style-type: none;
+    justify-content: center;
+    display: flex;
+    
+}
+
+nav a{
+    font-weight: normal;
+    color: black;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: white;
+}
+
+.contenido_carrito{
+    margin: 20px auto;
+    border-radius: 10px;
+    padding: 25px;
+    width: 90%;
+    background-color: #F0F9FC;
+}
+
+.contenido_carrito h1{
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.carrito{
+
+    margin-bottom: 20px;
+    border-radius: 10px;
+    gap: 20px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.productos_del_carrito{
+
+    width: 70%;
+}
+
+
+
+.resumen_del_pedido{
+    border-radius: 10px;
+    background-color: #F4F6F8;
+    padding: 20px;
+    width: 30%;
+}
+
+.resumen_del_pedido h2{
+    border-bottom: 1px solid #DCE7EC;
+    font-size: 18px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+
+}
+
+.productos{
+    border: 1px solid #DCE7EC;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: white;
+    gap: 20px;
+    align-items: center;
+    display: flex;
+}
+
+.productos img{
+
+    width: 130px;
+}
+
+.detalle_del_producto{
+    width: 60%;
+   
+}
+
+.detalle_del_producto h2{
+    text-align: left;
+    font-size: 18px;
+}
+
+
+
+.botones{
+    gap: 10px;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+}
+
+.cantidad_de_productos{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cantidad_de_productos button{
+    transition: 0,3s;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid #002849;
+    font-size: 18px;
+    cursor: pointer;
+    width: 25px;
+    height: 25px;
+}
+
+
+.cantidad_de_productos button:hover{
+    transform: translateY(-3px);
+}
+
+.Eliminar{
+    color: #D32F2F;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    font-size: 15px;
+}
+
+.detalle_del_pedido{
+    margin-bottom: 20px;
+    justify-content: space-between;
+    display: flex;
+
+}
+
+
+
+.total{
+    margin-bottom: 20px;
+    padding-top: 10px;
+    border-top: 1px solid  #DCE7EC;
+    font-size: 22px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+}
+
+.boton_de_pago{
+    transition: 0,3s;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    color: black;
+    width: 100%;
+    font-size: 15px;
+    padding: 15px;
+    background-color: #00B9D9;
+}
+
+.boton_de_pago:hover{
+    transform:translateY(-3px)
+}
+
+.recomendaciones{
+    gap: 20px;
+    display: flex;
+}
+
+.recomendaciones_de_productos{
+    border-radius: 10px;
+    padding: 15px;
+    width: 25%;
+    background-color: white;
+}
+
+.recomendaciones_de_productos img{
+    width: 75%;
+    display: block;
+    margin: auto;
+
+}
+
+.recomendaciones_de_productos h3{
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+
+.recomendaciones_de_productos button{
+    transition: 0,3s;
+    font-size: 14px;
+    margin-top: 10px;
+    cursor: pointer;
+    width: 100%;
+    border: none;
+    background-color: #00B9D9;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.recomendaciones_de_productos button:hover{
+    transform: translateY(-3px);
+}
+.marca{
+    
+    font-size: 14px;
+    color: dimgrey;
+}
+
+section h2{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.precio{
+    color: #00879E;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+
+.parte_footer{
+    gap: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+footer h3{
+    margin-bottom: 20px;
+    color: #00B9D9;
+}
+
+footer p{
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.derechos{
+    border-top: 1px solid black;
+    padding-top: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
